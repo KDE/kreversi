@@ -9,13 +9,13 @@
 # Ozan Çağlayan <ozan@pardus.org.tr>, 2010.
 # obsoleteman <tulliana@gmail.com>, 2008-2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013.
-# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2026-05-02 19:53+0300\n"
+"PO-Revision-Date: 2026-12-29 23:28+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -438,22 +438,22 @@ msgstr "Ana Araç Çubuğu"
 #: kreversiview.cpp:261
 #, kde-format
 msgid "Red can not perform any move. It is blue turn again."
-msgstr "Kırmızı herhangi bir hareket yapamaz. Mavinin sırası."
+msgstr "Kırmızı herhangi bir hamle yapamaz. Mavinin sırası."
 
 #: kreversiview.cpp:262
 #, kde-format
 msgid "White can not perform any move. It is black turn again."
-msgstr "Beyaz herhangi bir hareket yapamaz. Siyahın sırası."
+msgstr "Beyaz herhangi bir hamle yapamaz. Siyahın sırası."
 
 #: kreversiview.cpp:271
 #, kde-format
 msgid "Blue can not perform any move. It is red turn again."
-msgstr "Mavi herhangi bir hareket yapamaz. Kırmızının sırası."
+msgstr "Mavi herhangi bir hamle yapamaz. Kırmızının sırası."
 
 #: kreversiview.cpp:272
 #, kde-format
 msgid "Black can not perform any move. It is white turn again."
-msgstr "Siyah herhangi bir hareket yapamaz. Beyazın sırası."
+msgstr "Siyah herhangi bir hamle yapamaz. Beyazın sırası."
 
 #: main.cpp:43
 #, kde-format
@@ -575,19 +575,19 @@ msgstr "Oyunu Başlat’a tıkla!"
 #, kde-format
 msgctxt "@title:window"
 msgid "Move History"
-msgstr "Hareket Geçmişi"
+msgstr "Hamle Geçmişi"
 
 #: mainwindow.cpp:111
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Last Move"
-msgstr "Son hareketi göster"
+msgstr "Son hamleyi göster"
 
 #: mainwindow.cpp:116
 #, kde-format
 msgctxt "@option:check"
 msgid "Show Legal Moves"
-msgstr "Geçerli hareketleri göster"
+msgstr "Geçerli hamleleri göster"
 
 #: mainwindow.cpp:121
 #, kde-format
@@ -623,7 +623,7 @@ msgstr "Renkli çipler kullan"
 #, kde-format
 msgctxt "@action"
 msgid "Show Move History"
-msgstr "Hareket Geçmişini Göster"
+msgstr "Hamle Geçmişini Göster"
 
 #: mainwindow.cpp:219 mainwindow.cpp:234 mainwindow.cpp:247 mainwindow.cpp:255
 #, kde-format
